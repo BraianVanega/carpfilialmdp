@@ -19,6 +19,39 @@ export type Novedad = {
 
 export const novedades: Novedad[] = [
   {
+    slug: "river-final-clausura-la-plata",
+    fecha: "2026-12-06",
+    etiqueta: "Partido",
+    titulo: "¡River está en la final! Se juega en La Plata",
+    resumen:
+      "River es finalista del Torneo Clausura y la final se jugaría el sábado 12 de diciembre en el Estadio Único de La Plata. La filial no vende entradas: cuando tengamos información, te avisamos.",
+    aviso: {
+      titulo: "No vendemos entradas",
+      texto:
+        "La filial no vende entradas para la final. Cuando tengamos información sobre la venta, la vamos a compartir por acá y por nuestras redes.",
+    },
+    cuerpo: [
+      "¡River está en la final del Torneo Clausura! Después de ganarle con autoridad a Independiente en la semifinal en el Monumental, el equipo se metió en el partido que define al campeón.",
+      "La final se jugaría el sábado 12 de diciembre en el Estadio Único Diego Armando Maradona de La Plata. El horario todavía no está confirmado oficialmente.",
+      "El rival sale de la otra semifinal, entre Rosario Central y Boca, que se juega en el Gigante de Arroyito.",
+      "Sabemos que muchos hinchas de Mar del Plata quieren estar en La Plata. Por eso aclaramos: la filial no vende entradas para la final. Apenas tengamos información sobre la venta, los precios o los puntos de compra, la vamos a compartir por acá y por nuestras redes.",
+      "Foto: Iván Furlan, Wikimedia Commons (CC BY-SA 4.0).",
+    ],
+    portada: {
+      url: "/images/novedades/river-final-la-plata.jpg",
+      alt: "Vista aérea del Estadio Único Diego Armando Maradona de La Plata",
+      width: 1200,
+      height: 675,
+    },
+    imagenes: [{
+      url: "/images/novedades/river-final-la-plata.jpg",
+      alt: "Vista aérea del Estadio Único Diego Armando Maradona de La Plata",
+      width: 1200,
+      height: 675,
+    }],
+    imagenOg: "/images/novedades/river-final-la-plata-og.jpg",
+  },
+  {
     slug: "river-aldosivi",
     fecha: "2026-10-30",
     etiqueta: "Partido",
